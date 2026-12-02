@@ -1,4 +1,4 @@
-const sumAll = function(a, b, ...c) {
+const sumAll = function(a, b) {
     if ((a < 0 || b < 0) || (a !== parseInt(a, 10) || b !== parseInt(b, 10))) {return 'ERROR'};
     let summ = a + b
     if (a < b){
